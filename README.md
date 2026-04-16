@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi 👋, I'm Munazir Ali
 
-<!--
-**Munazir00/Munazir00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer | ☕ Java Developer | 🌱 MERN Stack Learner | 🚀 Passionate about Web Development
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+* 🔭 Currently working on **Frontend Projects**
+* 🌱 Learning **JavaScript & MERN Stack**
+* 💡 Interested in **Web Development & Backend Development**
+* 🎯 Goal: Become **Full Stack Developer**
+* ⚡ Skills: Java, SQL, HTML, CSS, JavaScript
+
+---
+
+## 🚀 My Projects
+
+* 🛒 **Amazon Clone** (HTML, CSS)
+* ✊✋✌ **Rock Paper Scissors Game** (JavaScript)
+* 💱 **Currency Converter** (API Project)
+
+---
+
+## 🛠️ Skills
+
+### Frontend
+
+* HTML
+* CSS
+* JavaScript
+
+### Backend / Programming
+
+* Java
+* SQL
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+
+  
+## 📫 Connect With Me
+
+* GitHub: https://github.com/Munazir00
+
